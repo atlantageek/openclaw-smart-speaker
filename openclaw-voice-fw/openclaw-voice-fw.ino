@@ -31,7 +31,7 @@
 const char* WIFI_SSID = "MY-NETWORKSSID";
 const char* WIFI_PASSWORD = "MY-WIFI-PASSWORD";
 const char* BRIDGE_KEY = "chooseme";
-const char* BRIDGE_URL = "http://:8080/talk";
+const char* BRIDGE_URL = "http://openclaw-server:8080/talk";
 constexpr size_t MAX_RECORD_SAMPLES = 16000 * 10;
 int16_t* recording = nullptr;
 
